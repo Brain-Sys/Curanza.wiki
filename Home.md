@@ -5,7 +5,7 @@ Using Curanza you can successfully apply MVVM pattern to your applications.
 # Purposes
 The main purpose of Curanza is to simplify the development of a UWP app for any supported platform.
 Today a modern app is developed using MVVM pattern, and Curanza helps you to successfully apply this pattern.
-Using Curanza, for example, you can bind a RelayCommand (and optionally his parameter) to most useful gesture/events
+Using Curanza, for example, you can bind a RelayCommand (and optionally his parameter) to most typical gesture/events
 performed by the user on the UI.
 
 # Dependencies
