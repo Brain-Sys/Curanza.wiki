@@ -1,6 +1,6 @@
-You can bind a RelayCommand when a TextBox content matches a specified regular expression.
+You can bind a RelayCommand when a TextBox content matches a specified regular expression. Optionally, you can pass an object parameter.
 
-In the example, the command RegexCommand is executed when the user insert only one digit.
+In the example, the command RegexCommand is executed when the user insert a digit.
 
 ```<TextBox Text="insert a digit to execute the command"
 		 curanza:TextBoxHelper.RegexCommand="{Binding RegexCommand}"
