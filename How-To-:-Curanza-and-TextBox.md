@@ -13,3 +13,7 @@ In the example, the command RegexCommand is executed when the user insert three 
 		 curanza:TextBoxHelper.RegexCommand="{Binding RegexCommand}"
 		 curanza:TextBoxHelper.RegexExpression="[A-Z][A-Z][A-Z]"
 		 curanza:TextBoxHelper.RegexCommandParameter="parameter 2"/>```
+
+In the example below, the TextBox has been set to auto-select the text contained when it gets focus.
+
+```<TextBox curanza:TextBoxHelper.AutoSelectAll="True" />```
