@@ -10,8 +10,10 @@ performed by the user on the UI.
 
 # Dependencies
 Curanza is built on top of MVVM Light Toolkit developed by Laurent Bugnion.
+
 You can get more information about MVVM Light Toolkit at the following url:
 https://mvvmlight.codeplex.com/
 http://www.mvvmlight.net/
+
 You can get MVVM Light Toolkit using NuGet directly from Visual Studio or using official website:
 https://www.nuget.org/packages/MvvmLightLibs/
