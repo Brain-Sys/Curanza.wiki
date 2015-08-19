@@ -15,5 +15,4 @@ You can get more information about MVVM Light Toolkit at the following url:
 * https://mvvmlight.codeplex.com/
 * http://www.mvvmlight.net/
 
-You can get MVVM Light Toolkit using NuGet directly from Visual Studio or using official website:
-* https://www.nuget.org/packages/MvvmLightLibs/
+When you get Curanza from NuGet, you automatically download MVVM Light Toolkit.
