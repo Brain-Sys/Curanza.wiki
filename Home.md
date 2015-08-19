@@ -15,4 +15,4 @@ You can get more information about MVVM Light Toolkit at the following url:
 * https://mvvmlight.codeplex.com/
 * http://www.mvvmlight.net/
 
-When you get Curanza from NuGet, you automatically download MVVM Light Toolkit.
+When you get Curanza from NuGet, you automatically download MVVM Light Toolkit. No worries about that!
