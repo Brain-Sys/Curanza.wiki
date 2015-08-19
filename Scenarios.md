@@ -1,3 +1,5 @@
+# Scenarios
+
 Using Curanza you can execute a command:
 * when a TextBox matches a specified regular expression
 * when a FrameworkElement on a page is loaded and rendered on the screen
