@@ -3,6 +3,4 @@ You can bind a RelayCommand when the user use the mouse wheel over any UIElement
 In the example, the commands DownCommand and UpCommand are executed when the user use the mouse.
 Two different integer parameters are passed.
 
-```<Border Background="Red" Margin="32"
-  curanza:Wheel.DownCommand="{Binding DownCommand}" curanza:Wheel.DownCommandParameter="5"
-  curanza:Wheel.UpCommand="{Binding UpCommand}" curanza:Wheel.UpCommandParameter="20" />```
+```<Border Background="Red" Margin="32" curanza:Wheel.DownCommand="{Binding DownCommand}" curanza:Wheel.DownCommandParameter="5" curanza:Wheel.UpCommand="{Binding UpCommand}" curanza:Wheel.UpCommandParameter="20" />```
