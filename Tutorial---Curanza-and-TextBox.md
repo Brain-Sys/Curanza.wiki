@@ -1,4 +1,5 @@
 You can bind a RelayCommand when a TextBox content matches a specified regular expression.
+
 In the example, the command RegexCommand is executed when the user insert only one digit.
 
 ```<TextBox Text="insert a digit to execute the command"
