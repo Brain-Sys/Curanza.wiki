@@ -3,4 +3,4 @@ Optionally you can pass any parameter to the command.
 
 See the example below.
 
-```<Border curanza:Hold.Command="{Binding Command}" curanza:Hold.CommandParameter="1" />```
+```<Border Background="White" curanza:Hold.Command="{Binding Command}" curanza:Hold.CommandParameter="1" />```
