@@ -10,7 +10,8 @@ You can pass any custom parameter to the command.
 
 In the example below, the command EditItemCommand is executed when the user performs a double-tap on the TextBlock.
 
-```<TextBlock curanza:FrameworkElementHelper.DoubleTappedCommand="{Binding EditItemCommand}" curanza:FrameworkElementHelper.DoubleTappedCommandParameter="{Binding}">```
+```<TextBlock curanza:FrameworkElementHelper.DoubleTappedCommand="{Binding EditItemCommand}"
+curanza:FrameworkElementHelper.DoubleTappedCommandParameter="{Binding}">```
 
 You can bind a RelayCommand when the user press any key and the associated FrameworkElement has focus.
 You can pass any custom parameter to the command. Is no key is specified, Enter key is used.
