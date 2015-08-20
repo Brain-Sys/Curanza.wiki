@@ -3,9 +3,7 @@ You can pass any custom parameter to the command.
 
 In the example below, the command LoadedCommand is executed when the Grid is loaded from the UWP engine.
 
-```<Grid DataContext="{StaticResource featuresVm}"
-  curanza:FrameworkElementHelper.LoadedCommand="{Binding LoadedCommand}"
-  curanza:FrameworkElementHelper.LoadedCommandParameter="1">```
+```<Grid DataContext="{StaticResource featuresVm}" curanza:FrameworkElementHelper.LoadedCommand="{Binding LoadedCommand}" curanza:FrameworkElementHelper.LoadedCommandParameter="1">```
 
 You can bind a RelayCommand when the user double-tap any FrameworkElement on the UI.
 You can pass any custom parameter to the command.
@@ -22,4 +20,5 @@ See the example below. The command ConfirmItemCommand is executed when the user 
 ```<TextBox Text="{Binding Description}" curanza:FrameworkElementHelper.KeyDownCommand="{Binding ConfirmItemCommand}" curanza:FrameworkElementHelper.KeyDownCommandParameter="{Binding}" />```
 
 You can specify a different key using the Key property (F4 in the example).
+
 ```<TextBox Text="{Binding Description}" curanza:FrameworkElementHelper.KeyDownCommand="{Binding ConfirmItemCommand}" curanza:FrameworkElementHelper.KeyDownCommandParameter="{Binding}" curanza:FrameworkElementHelper.Key="F4" />```
