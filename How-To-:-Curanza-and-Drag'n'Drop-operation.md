@@ -1,6 +1,6 @@
 Drag'n'Drop is a complex operation that the user can perform on the UI.
 
-Curanza simplify all your work.
+Curanza simplify all your work using MVVM approach.
 
 You can bind a RelayCommand when the user begin to drag any UIElement on the UI (DragCommand property).
 You can bind a RelayCommand when the user drops over any UIElement on the UI (DropCommand property).
