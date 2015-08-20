@@ -9,3 +9,9 @@ In the example below, the command LoadedCommand is executed when the Grid is loa
 
 You can bind a RelayCommand when the user double-tap any FrameworkElement on the UI.
 You can pass any custom parameter to the command.
+
+In the example below, the command EditItemCommand is executed when the user performs a double-tap on the TextBlock.
+
+```<TextBlock
+  curanza:FrameworkElementHelper.DoubleTappedCommand="{Binding EditItemCommand}"
+  curanza:FrameworkElementHelper.DoubleTappedCommandParameter="{Binding}">```
