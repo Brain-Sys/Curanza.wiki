@@ -10,8 +10,9 @@ You can set any icon using the DataPackageOperation property (by default is set 
 In both drag and drop commands you can pass any custom parameters.
 
 See the example below for more details about drag'n'drop management with Curanza.
-```<TextBlock curanza:DragDropHelper.DragCommand="{Binding DragCommand,Source={StaticResource dragdropVm}}" curanza:DragDropHelper.DragCommandParameter="{Binding}">
-<ListBox ItemsSource="{Binding Destination}" ItemTemplate="{StaticResource person}" curanza:DragDropHelper.DropCommand="{Binding DropCommand,Source={StaticResource dragdropVm}}" curanza:DragDropHelper.DataPackageOperation="Link" />```
+```<TextBlock curanza:DragDropHelper.DragCommand="{Binding DragCommand,Source={StaticResource dragdropVm}}" curanza:DragDropHelper.DragCommandParameter="{Binding}">```
+
+```<ListBox ItemsSource="{Binding Destination}" ItemTemplate="{StaticResource person}" curanza:DragDropHelper.DropCommand="{Binding DropCommand,Source={StaticResource dragdropVm}}" curanza:DragDropHelper.DataPackageOperation="Link" />```
 
 With this XAML, the user can begin a drag'n'drop operation from the TextBlock: the command DragCommand is executed.
 When the user drag over the ListBox, the CanExecute of the DropCommand is automatically executed.
