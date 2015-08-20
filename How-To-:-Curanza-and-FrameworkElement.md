@@ -14,4 +14,4 @@ In the example below, the command EditItemCommand is executed when the user perf
 
 ```<TextBlock
   curanza:FrameworkElementHelper.DoubleTappedCommand="{Binding EditItemCommand}"
-  curanza:FrameworkElementHelper.DoubleTappedCommandParameter="{Binding}">```
+  curanza:FrameworkElementHelper.DoubleTappedCommandParameter="{Binding}" />```
